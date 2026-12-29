@@ -174,7 +174,18 @@ h1, h2, h3 {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  margin-bottom: 34px;
+  margin-bottom: 22px;
+}
+
+.hero-community-note {
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 3px solid var(--gold-warm);
+  padding: 12px 16px;
+  border-radius: 0 10px 10px 0;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.94);
+  margin: 0 0 26px;
+  max-width: 580px;
 }
 
 .btn {
@@ -548,6 +559,51 @@ h1, h2, h3 {
   color: var(--text-muted);
 }
 
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.location-card {
+  background: var(--white);
+  color: var(--text-dark);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.location-tag {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--orange-accent);
+  text-transform: uppercase;
+}
+
+.location-card h3 {
+  color: var(--green-primary);
+  margin: 0;
+  font-size: 20px;
+}
+
+.location-card p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.location-link {
+  margin-top: 6px;
+  font-weight: 700;
+  color: var(--green-primary);
+}
+
+.location-link:hover {
+  color: var(--orange-accent);
+}
+
 /* Connect */
 .connect-card {
   display: flex;
@@ -600,7 +656,7 @@ h1, h2, h3 {
 
 /* Responsive */
 @media (max-width: 900px) {
-  .hero-grid, .cards-grid-3, .calc-wrapper, .steps-grid, .footer-inner {
+  .hero-grid, .cards-grid-3, .calc-wrapper, .steps-grid, .locations-grid, .footer-inner {
     grid-template-columns: 1fr;
   }
 
