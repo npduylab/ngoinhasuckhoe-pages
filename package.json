@@ -1,0 +1,10 @@
+{
+  "name": "ngoinhasuckhoe-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Ngôi Nhà Sức Khỏe — Khỏe chủ động (ngoinhasuckhoe.com)",
+  "scripts": {
+    "dev": "npx wrangler pages dev .",
+    "deploy": "npx wrangler pages deploy . --project-name=ngoinhasuckhoe"
+  }
+}
